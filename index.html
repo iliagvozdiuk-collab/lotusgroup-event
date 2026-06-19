@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Технологический бизнес в 2026 году — закрытое мероприятие · 10 июля 2026</title>
+<style>
+:root{
+  --green:#035432; --green-2:#007A49;
+  --ink:#2A2D33; --muted:#4C525D;
+  --tint:#F0F7F4; --tint-2:#E6F0EB;
+  --bg:#EFF0ED; --card:#FFFFFF; --line:#E2E5E2;
+  --blue:#2b50e0; --navy:#051c2c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:rgba(3,84,50,.12)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+.wm{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--ink)}
+.wm .d{width:9px;height:9px;border-radius:50%;background:var(--green);flex:0 0 auto}
+.wm .t{letter-spacing:.06em;text-transform:uppercase;font-size:15px;white-space:nowrap}
+.wm-v .d{background:var(--blue)}
+.wm-v .t{letter-spacing:.02em;text-transform:none;color:var(--navy)}
+.wm-v .t b{color:var(--blue);font-weight:700}
+
+header{position:sticky;top:0;z-index:20;background:rgba(239,240,237,.88);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;min-height:58px;gap:12px}
+.tag-closed{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--green);
+  border:1px solid var(--green);border-radius:999px;padding:6px 13px;white-space:nowrap}
+
+.orgband{background:var(--card);border-bottom:1px solid var(--line)}
+.orgband-in{display:flex;align-items:center;gap:20px 36px;flex-wrap:wrap;padding:18px 24px}
+.og{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.og-lbl{font-size:11px;font-weight:700;letter-spacing:.10em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.og-div{width:1px;align-self:stretch;background:var(--line)}
+.mmc svg{height:22px;width:auto;display:block}
+
+.hero{position:relative;overflow:hidden;padding:54px 0 44px}
+.hero::after{content:"";position:absolute;top:-40px;right:-40px;width:340px;height:340px;pointer-events:none;
+  background:repeating-linear-gradient(135deg,transparent 0 15px,rgba(3,84,50,.05) 15px 16px);
+  -webkit-mask:radial-gradient(circle at top right,#000,transparent 72%);mask:radial-gradient(circle at top right,#000,transparent 72%)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--green);
+  background:var(--tint);border-radius:999px;padding:7px 15px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,7vw,54px);line-height:1.08;font-weight:800;letter-spacing:-.01em;margin:0 0 16px;color:var(--ink);max-width:18ch}
+.themes{font-size:clamp(15px,4vw,20px);font-weight:700;color:var(--green);margin:0 0 18px;letter-spacing:.01em}
+.lede{font-size:clamp(15px,4vw,17px);color:var(--muted);max-width:62ch;margin:0 0 24px}
+.meta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.chip{display:inline-flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:13px 16px;font-size:14.5px;font-weight:600;color:var(--ink);min-height:48px;text-decoration:none}
+.chip svg{width:18px;height:18px;color:var(--green);flex:0 0 auto}
+a.chip{transition:.15s}
+a.chip:hover,a.chip:active{border-color:var(--green);color:var(--green);background:var(--tint)}
+a.chip .go{margin-left:2px;opacity:.7}
+.btn{display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;text-decoration:none;font-family:inherit;
+  font-size:14.5px;font-weight:700;letter-spacing:.02em;border-radius:10px;padding:14px 26px;transition:.15s}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:#06633c}
+
+section{padding:42px 0}
+.sec-head{display:flex;align-items:center;gap:13px;margin-bottom:8px}
+.sec-head .bar{width:5px;height:28px;border-radius:3px;background:var(--green);flex:0 0 auto}
+.sec-head h2{font-size:clamp(22px,5.5vw,30px);font-weight:800;margin:0;color:var(--ink)}
+.sec-sub{color:var(--muted);font-size:15px;margin:0 0 26px;padding-left:18px}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:104px 1fr;gap:16px}
+.tl-time{font-weight:700;color:var(--green);font-size:14px;text-align:right;padding-top:15px;white-space:nowrap}
+.tl-body{border-left:2px solid var(--line);padding:13px 0 22px 22px;position:relative}
+.tl:last-child .tl-body{padding-bottom:4px}
+.tl-body::before{content:"";position:absolute;left:-8px;top:17px;width:13px;height:13px;border-radius:50%;background:var(--green);border:3px solid var(--bg)}
+.tl-body.soft::before{background:var(--line)}
+.tl-body h3{font-size:17px;font-weight:700;margin:0 0 3px;color:var(--ink);line-height:1.28}
+.tl-host{font-size:13px;font-weight:700;color:var(--green-2);margin:0 0 7px}
+.tl-body p{font-size:14.5px;color:var(--muted);margin:0}
+.tl-body ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.tl-body ul li{margin:2px 0}
+.tl-qa{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:8px;opacity:.85}
+
+/* details panel */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:grid;grid-template-columns:1.15fr 1fr;box-shadow:0 8px 28px rgba(16,40,30,.05)}
+.panel .left{padding:30px 30px}
+.panel .right{background:var(--green);color:#fff;padding:30px 30px;display:flex;flex-direction:column;justify-content:center}
+.dl{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.dl:last-child{border-bottom:0}
+.dl .ic{width:40px;height:40px;border-radius:10px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.dl .ic svg{width:20px;height:20px;color:var(--green)}
+.dl .k{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 3px}
+.dl .v{font-size:15.5px;font-weight:600;color:var(--ink);margin:0}
+a.dl:hover .v,a.dl:active .v{color:var(--green)}
+.dl .v .go{color:var(--green);font-weight:700;white-space:nowrap}
+.panel .right .rt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.82;margin:0 0 12px}
+.panel .right .rv{font-size:21px;font-weight:700;line-height:1.3;margin:0}
+.panel .right .rs{font-size:14px;opacity:.92;margin:14px 0 0}
+
+/* speaker */
+.speaker{display:flex;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 28px rgba(16,40,30,.05)}
+.sp-photo{flex:0 0 auto;width:190px;height:228px;border-radius:14px;overflow:hidden;background:#0e0e12}
+.sp-photo img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
+.sp-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--tint);border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.sp-info h3{font-size:22px;font-weight:800;margin:0 0 4px;color:var(--ink)}
+.sp-role{font-size:14px;font-weight:700;color:var(--green-2);margin:0 0 12px}
+.sp-note{font-size:14.5px;color:var(--muted);margin:0;max-width:54ch}
+
+/* registration band */
+.reg{background:var(--green);border-radius:20px;padding:40px 36px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.reg::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 16px,rgba(255,255,255,.045) 16px 17px)}
+.reg h2{font-size:clamp(22px,3.2vw,30px);font-weight:800;margin:0 0 10px;position:relative}
+.reg p{font-size:15.5px;opacity:.92;max-width:60ch;margin:0 auto 24px;position:relative}
+.reg-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;position:relative}
+.btn-white{background:#fff;color:var(--green)}
+.btn-white:hover{background:#eef6f1}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 36px;margin-top:8px}
+.foot-note{text-align:center;color:var(--muted);font-size:13px;margin:0}
+/* svoioai credit */
+.madeby{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.sv-logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.sv-brain{width:22px;height:22px;color:#8b5cf6;flex:0 0 auto}
+.sv-name{font-weight:700;font-size:18px;color:var(--ink);letter-spacing:-.01em}
+.sv-name b{color:#8b5cf6;font-weight:700}
+.mb-desc{font-size:13px;color:var(--muted);margin:12px 0 0;max-width:66ch;line-height:1.55}
+.mb-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:12.5px;color:var(--muted)}
+
+@media(max-width:860px){ .panel{grid-template-columns:1fr} }
+@media(max-width:560px){
+  .wrap{padding:0 18px}
+  .tag-closed{display:none}
+  .orgband-in{padding:16px 18px;gap:14px}
+  .og-div{display:none}
+  .og{width:100%}
+  .hero{padding:34px 0 30px}
+  .hero::after{width:220px;height:220px}
+  section{padding:32px 0}
+  .meta{flex-direction:column;align-items:stretch}
+  .chip{width:100%}
+  .tl{grid-template-columns:1fr;gap:0}
+  .tl-time{text-align:left;padding:0 0 0 22px;font-size:13px}
+  .tl-body{padding-top:6px}
+  .tl-body::before{top:-18px}
+  .panel .left,.panel .right{padding:24px 22px}
+  .speaker{flex-direction:column;text-align:center;align-items:center;gap:18px}
+  .sp-photo{width:180px;height:212px}
+  .sp-note{max-width:none}
+  .reg{padding:30px 22px}
+  .reg-btns{flex-direction:column}
+  .reg-btns .btn{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <span class="wm"><i class="d"></i><span class="t">Lotus&nbsp;Legal</span></span>
+    <span class="tag-closed">Закрытое мероприятие</span>
+  </div>
+</header>
+
+<section class="orgband">
+  <div class="wrap orgband-in">
+    <div class="og">
+      <span class="og-lbl">Организатор</span>
+      <span class="wm"><i class="d"></i><span class="t">Lotus&nbsp;Legal</span></span>
+    </div>
+    <div class="og-div"></div>
+    <div class="og">
+      <span class="og-lbl">Партнёры</span>
+      <span class="mmc"><svg width="221" height="37" viewBox="0 0 221 37" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#cl0)"><path d="M157.079 28.485H121.889C120.303 28.4895 118.758 27.9858 117.49 27.0501C116.508 26.3149 115.74 25.3389 115.263 24.22C114.589 22.5359 114.582 20.665 115.242 18.9758H105.274C104.969 20.1849 104.805 21.4242 104.785 22.6698C104.785 30.5713 111.499 37 119.75 37H157.079V28.485Z" fill="#035432"/><path d="M119.679 8.42482H160.617C159.404 10.98 157.471 13.1402 155.048 14.6494C152.624 16.1586 149.812 16.9534 146.942 16.9398H106.006C107.217 14.384 109.15 12.2232 111.573 10.714C113.997 9.20476 116.81 8.41028 119.679 8.42482Z" fill="#035432"/><path d="M194.103 0L205.967 0.0225463L220.28 12.6046L206.262 25.2744H194.154L204.041 16.9398H157.079C158.29 14.3841 160.222 12.2236 162.646 10.7144C165.07 9.20518 167.883 8.41056 170.752 8.4248H204.186L194.103 0Z" fill="#035432"/><path d="M102.131 8.36298H95.6659C93.2484 8.36298 90.9491 9.43868 89.3643 11.3114L71.4859 32.4383C74.2973 36.1074 79.6805 36.2183 82.6331 32.6678L93.6643 19.4038V36.6716H102.131V8.36298Z" fill="#035432"/><path d="M52.3925 8.36298H59.0837C61.5306 8.36298 63.5774 9.2109 65.1627 11.1222L76.1175 24.3288L70.4333 30.9178L60.8592 19.4038V36.6717H52.3925V8.36298Z" fill="#035432"/><path d="M49.7381 8.36298H43.2737C40.8557 8.36298 38.5566 9.43868 36.9718 11.3114L19.0934 32.4383C21.9048 36.1074 27.288 36.2183 30.2407 32.6678L41.2714 19.4038V36.6716H49.7381V8.36298Z" fill="#035432"/><path d="M0 8.10962H6.41448C8.86132 8.10962 11.1849 9.21095 12.7702 11.1222L23.7249 24.3288L18.0408 30.9179L8.46668 19.4038V36.6717H0V8.10962Z" fill="#035432"/></g><defs><clipPath id="cl0"><rect width="221" height="37" fill="#fff"/></clipPath></defs></svg></span>
+      <span class="wm wm-v"><i class="d"></i><span class="t">V<b>и</b>ка&nbsp;Protocol</span></span>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Для партнёров и клиентов · по приглашению</span>
+      <h1>Технологический бизнес в&nbsp;2026 году</h1>
+      <p class="themes">Международная экспансия&nbsp;· ИНТЦ&nbsp;· Искусственный интеллект</p>
+      <p class="lede">Закрытое мероприятие, посвящённое развитию технологического бизнеса и&nbsp;актуальным изменениям 2026 года: международные рынки, инновационные центры и&nbsp;практическое внедрение ИИ.</p>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>10 июля 2026 · 16:00</span>
+        <a class="chip" href="https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%2C%20%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%201%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Кластер «Ломоносов», Москва <span class="go">— на карте&nbsp;↗</span></a>
+      </div>
+      <a class="btn btn-green" href="https://clck.ru/3Rtkiv" target="_blank" rel="noopener">Зарегистрироваться
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><span class="bar"></span><h2>Программа мероприятия</h2></div>
+      <p class="sec-sub">10 июля 2026 · с&nbsp;15:30 до&nbsp;22:00 · Кластер «Ломоносов».</p>
+
+      <div class="tl"><div class="tl-time">15:30–16:00</div><div class="tl-body soft">
+        <h3>Регистрация участников</h3></div></div>
+
+      <div class="tl"><div class="tl-time">16:00–16:20</div><div class="tl-body">
+        <h3>Открытие мероприятия</h3>
+        <p>Приветственное слово организаторов. Краткий обзор программы и&nbsp;ключевых тем встречи.</p></div></div>
+
+      <div class="tl"><div class="tl-time">16:20–17:05</div><div class="tl-body">
+        <h3>Международная экспансия технологических компаний</h3>
+        <p class="tl-host">Экспертная сессия EMC и&nbsp;Lotus Legal</p>
+        <p>Правовые и&nbsp;практические аспекты работы со странами СНГ:</p>
+        <ul>
+          <li>актуальные модели выхода на зарубежные рынки;</li>
+          <li>особенности взаимодействия с&nbsp;иностранными контрагентами;</li>
+          <li>юридическое сопровождение международных проектов;</li>
+          <li>вопросы миграционного регулирования в&nbsp;России и&nbsp;странах СНГ.</li>
+        </ul>
+        <p class="tl-qa">17:05–17:15 — вопросы и&nbsp;ответы</p></div></div>
+
+      <div class="tl"><div class="tl-time">17:15–18:00</div><div class="tl-body">
+        <h3>ИНТЦ 2026</h3>
+        <p class="tl-host">Эксперты Lotus Legal</p>
+        <p>Мониторинг деятельности резидентов ИНТЦ, изменения налогового законодательства и&nbsp;роль интеллектуальной собственности в&nbsp;развитии технологического бизнеса.</p>
+        <p class="tl-qa">18:00–18:10 — вопросы и&nbsp;ответы</p></div></div>
+
+      <div class="tl"><div class="tl-time">18:10–18:30</div><div class="tl-body soft">
+        <h3>Перерыв</h3></div></div>
+
+      <div class="tl"><div class="tl-time">18:30–19:05</div><div class="tl-body">
+        <h3>Искусственный интеллект в&nbsp;бизнесе</h3>
+        <p class="tl-host">Партнёрская сессия Vika Protocol</p>
+        <p>Практические кейсы внедрения ИИ-агентов, автоматизации бизнес-процессов и&nbsp;повышения эффективности работы компаний.</p>
+        <p class="tl-qa">19:05–19:15 — вопросы и&nbsp;ответы</p></div></div>
+
+      <div class="tl"><div class="tl-time">19:15–19:30</div><div class="tl-body">
+        <h3>Общая дискуссия и&nbsp;подведение итогов</h3>
+        <p>Открытый диалог с&nbsp;участниками, обсуждение практических вопросов и&nbsp;обмен опытом.</p></div></div>
+
+      <div class="tl"><div class="tl-time">19:30–22:00</div><div class="tl-body">
+        <h3>Фуршет и&nbsp;нетворкинг</h3>
+        <p class="tl-host">Ресторан Alma</p>
+        <p>Неформальное общение с&nbsp;участниками, партнёрами и&nbsp;экспертами мероприятия.</p></div></div>
+    </div>
+  </section>
+
+  <section style="padding-top:6px">
+    <div class="wrap">
+      <div class="sec-head"><span class="bar"></span><h2>Спикер</h2></div>
+      <p class="sec-sub">От организатора мероприятия.</p>
+      <div class="speaker">
+        <div class="sp-photo"><img src="artem.jpg" alt="Артём Добродиенко" loading="lazy"></div>
+        <div class="sp-info">
+          <span class="sp-badge">Спикер · Lotus Group</span>
+          <h3>Артём Добродиенко</h3>
+          <p class="sp-role">Генеральный директор «Лотос Групп»</p>
+          <p class="sp-note">Юридическое сопровождение технологического бизнеса: международная экспансия, ИНТЦ, налоги и&nbsp;интеллектуальная собственность.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:6px">
+    <div class="wrap">
+      <div class="sec-head"><span class="bar"></span><h2>Место и формат</h2></div>
+      <p class="sec-sub">Деловая программа, затем фуршет и&nbsp;нетворкинг.</p>
+      <div class="panel">
+        <div class="left">
+          <div class="dl"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></span>
+            <div><p class="k">Дата и время</p><p class="v">10 июля 2026 года, сбор с&nbsp;15:30</p></div></div>
+          <a class="dl" href="https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%2C%20%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%201%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div><p class="k">Место</p><p class="v">Кластер «Ломоносов», конференц-зал «Архангельск»<br>Раменский бульвар, д.&nbsp;1, Москва <span class="go">· на карте&nbsp;↗</span></p></div></a>
+          <div class="dl"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2v7a3 3 0 0 0 6 0V2M10 9v13M17 2c-1.5 1-2 3-2 6s.5 4 2 5v9"/></svg></span>
+            <div><p class="k">После программы</p><p class="v">Фуршет и&nbsp;нетворкинг в&nbsp;ресторане Alma</p></div></div>
+        </div>
+        <div class="right">
+          <p class="rt">Формат</p>
+          <p class="rv">Закрытое мероприятие для&nbsp;партнёров и&nbsp;клиентов</p>
+          <p class="rs">Участие по предварительной регистрации и&nbsp;подтверждению организаторами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:6px">
+    <div class="wrap">
+      <div class="reg">
+        <h2>Регистрация на мероприятие</h2>
+        <p>Количество мест ограничено. Зарегистрируйтесь по форме организаторов — и&nbsp;заполните короткую анкету участника, чтобы мы подготовили для&nbsp;вас более предметный разбор.</p>
+        <div class="reg-btns">
+          <a class="btn btn-white" href="https://clck.ru/3Rtkiv" target="_blank" rel="noopener">Зарегистрироваться на мероприятие
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline" href="https://anketa.svoioai.ru/" target="_blank" rel="noopener">Заполнить анкету участника</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-note">Закрытое мероприятие. Участие по предварительной регистрации и&nbsp;подтверждению организаторами.</p>
+    <div class="madeby">
+      <a class="sv-logo" href="https://svoioai.ru" target="_blank" rel="noopener">
+        <svg class="sv-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg>
+        <span class="sv-name">svoio<b>ai</b></span>
+      </a>
+      <p class="mb-desc">svoioai — платформа для создания профессиональных сайтов за&nbsp;минуту. Уникальный дизайн, тексты и&nbsp;структура — без&nbsp;программирования.</p>
+      <div class="mb-bottom">
+        <span>© 2026 svoioai. Все права защищены.</span>
+        <span>Москва, Россия</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
